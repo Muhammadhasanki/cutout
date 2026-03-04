@@ -1,0 +1,15 @@
+{
+  "framework": "nextjs",
+  "buildCommand": "npm run build",
+  "outputDirectory": ".next",
+  "functions": {
+    "app/api/remove-bg/route.ts": {
+      "maxDuration": 60,
+      "memory": 1024
+    },
+    "app/api/batch-remove-bg/route.ts": {
+      "maxDuration": 120,
+      "memory": 1024
+    }
+  }
+}
